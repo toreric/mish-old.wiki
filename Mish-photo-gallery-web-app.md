@@ -2,7 +2,7 @@
 
 **This system should be available** for any computer (Windows, Mac, Linux) with 
   any modern web browser; from a server, a cloud, or locally, when required support 
-  software is available (including Nodejs, SQLite and a some others). Its aim is to
+  software is available (including Nodejs, SQLite and some others). Its aim is to
   serve as a searchable photo archive gallery where the documentation is essential, 
   and also being a tool for preparing and showing photos in prepared albums as well as
   pictures selected for occasional purposes.*

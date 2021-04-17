@@ -53,6 +53,6 @@
   permit useful pointing when needed). Legends (text descriptions)
   appear below the pictures.
 
-*** There is a user login system** credentials
-
+**\* There is a user login system** where the user's credentials tells what
+  is allowed and not, regarding permanent modifications of albums and pictures.
 

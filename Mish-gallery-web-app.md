@@ -12,13 +12,28 @@
   (exception: GIFs). All texts and file names will be freely searchable
   over albums. This means that any image collection (directory/folder/
   album) may be "dis-structured" without loss of information regarding
-  any idividual image, except their sequencing and hide status in the
+  any individual image, except their sequencing and hide status in the
   directory/album.
 
 **Thumbnail and slideshow images** are automatically regenerated
   when needed (example: when the original image is updated/edited; the
   changes will be instantly visible in spite of browser caching)
-  They live in the same directory as their originals as (fake) PNG files
-  prefixed with _mini_ and  _show_, respectively. Actually, real PNGs may
+  _They live in the same directory_ as their originals as (fake) PNG files
+  prefixed with `_mini_` and  `_show_`, respectively. Actually, real PNGs may
   be rare, most are probably JPEGs. For example, a TIFF image has a JPEG
   thumbnail appearing as fake PNG.
+
+**Image names** (file names without extensions) must be unique within an
+  album, for example, `namex.png` and `namex.jpg` may not co-exist (NOTE:
+  still not entirely automatically prohibited). _File names_ may not
+  contain spaces (so far). Any image may be shown in several albums through
+  links, managed by the user's GUI.
+
+**Image albums**, directories distuingished by an indicator file named
+  `.imdb`, are leafs in directory trees with image files. Albums may be
+  pre-populated or filled by image uploads, managed by the GUI.
+  _Each image album_ contains its own auto-generated list of image names,
+  called `_imdb_order.txt`, with the desired image show order, and other
+  'show-time properties', such as hide/show settings.
+
+

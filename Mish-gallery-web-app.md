@@ -36,4 +36,9 @@
   called `_imdb_order.txt`, with the desired image show order, and other
   'show-time properties', such as hide/show settings.
 
+**The GUI is meant to be self-explaining** and intuitive, with an image
+  'content menu'. The user is encouraged to look att 'tool tip' texts.
+  There is an image temporary-marking tool, and the thumbnails are
+  draggable into desired order, which may be saved.*
+  There are no manuals except ` ? ` buttons.
 

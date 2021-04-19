@@ -33,7 +33,7 @@
   contain spaces (so far). Any image may be shown in several albums through
   links, managed by the user's GUI.**\***
 
-**Image albums**, directories distuingished by an indicator file named
+**Image albums**, directories distuingished by an empty indicator file named
   `.imdb`, are leafs in directory trees with image files. Albums may be
   pre-populated or filled by image uploads, managed by the GUI.*
   _Each image album_ contains its own auto-generated list of image names,

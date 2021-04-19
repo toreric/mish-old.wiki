@@ -3,8 +3,8 @@
 **The aim is to provide a simple, searchable photo archive gallery system**. The photo
   documentation should be essential, like also support for showing photos in prepared
   albums as well as pictures selected for occasional purposes.
-  It should be available for any computer (Windows, Mac, Linux) with 
-  any modern web browser; from a server, a cloud, or locally, when required support 
+  It should be available for any computer (Windows, Mac, Linux) with any modern
+  web browser; from a server, a cloud, or locally, as soon as required support 
   software is available (including Nodejs, SQLite and some others).
 
 **The GUI is meant to be self-explaining** and intuitive, with an image

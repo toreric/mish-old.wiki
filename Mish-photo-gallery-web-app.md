@@ -31,7 +31,7 @@
   album, for example, `namex.png` and `namex.jpg` may not co-exist (NOTE:
   still not entirely automatically prohibited). _File names_ may not
   contain spaces (so far). Any image may be shown in several albums through
-  links, managed by the user's GUI.
+  links, managed by the user's GUI.**\***
 
 **Image albums**, directories distuingished by an indicator file named
   `.imdb`, are leafs in directory trees with image files. Albums may be

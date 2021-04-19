@@ -7,6 +7,13 @@
   and also being a tool for preparing and showing photos in prepared albums as well as
   pictures selected for occasional purposes.**\***
 
+**The GUI is meant to be self-explaining** and intuitive, with an image
+  'content menu'. The user is encouraged to observe 'tool tip' texts.
+  There is an image temporary-marking tool, and the thumbnails are
+  draggable into desired order, which may be saved.**\***
+  There are no manuals except ` ? ` buttons. The ESC key has generally
+  a 'close window/go back/leave' meaning
+
 **Image descriptions** are contained in the metadata of the original image
   (exception: GIFs). All texts and file names will be freely searchable
   over albums. This means that any image collection (directory/folder/
@@ -14,6 +21,19 @@
   any individual image, except their sequencing and hide status in the
   directory/album. The description texts may be immediately updated when
   the pictures are viewed.**\***
+
+**Image albums**, directories distuingished by an empty indicator file named
+  `.imdb`, are leafs in directory trees with image files. Albums may be
+  pre-populated or filled by image uploads, managed by the GUI.*
+  _Each image album_ contains its own auto-generated list of image names,
+  called `_imdb_order.txt`, with the desired image show order, and other
+  'show-time properties', such as hide/show settings.
+
+**Image names** (file names without extensions) must be unique within an
+  album, for example, `namex.png` and `namex.jpg` may not co-exist (NOTE:
+  still not entirely automatically prohibited). _File names_ may not
+  contain spaces (so far). Any image may be shown in several albums through
+  links, managed by the user's GUI.**\***
 
 **Thumbnail and slideshow images** are automatically regenerated
   when needed (example: when the original image is updated/edited; the
@@ -25,29 +45,7 @@
   Also GIF images can be shown as thumbnail/slideshow fake "PNG GIF"s;
   in this case, however, without any metadata.
 
-
-
-**Image names** (file names without extensions) must be unique within an
-  album, for example, `namex.png` and `namex.jpg` may not co-exist (NOTE:
-  still not entirely automatically prohibited). _File names_ may not
-  contain spaces (so far). Any image may be shown in several albums through
-  links, managed by the user's GUI.**\***
-
-**Image albums**, directories distuingished by an empty indicator file named
-  `.imdb`, are leafs in directory trees with image files. Albums may be
-  pre-populated or filled by image uploads, managed by the GUI.*
-  _Each image album_ contains its own auto-generated list of image names,
-  called `_imdb_order.txt`, with the desired image show order, and other
-  'show-time properties', such as hide/show settings.
-
-**The GUI is meant to be self-explaining** and intuitive, with an image
-  'content menu'. The user is encouraged to observe 'tool tip' texts.
-  There is an image temporary-marking tool, and the thumbnails are
-  draggable into desired order, which may be saved.**\***
-  There are no manuals except ` ? ` buttons. The ESC key has generally
-  a 'close window/go back/leave' meaning
-
-**The layout should be ready for wall projection** to any meeting.
+**The screen layout should be ready for wall projection** to any meeting.
   At show time, the slide show may be run entirely from a keyboard,
   supplemented by mouse pointing (the cursor appearance should neatly
   permit useful pointing when needed). Legends (text descriptions)

@@ -1,11 +1,12 @@
 ## Goals and so far realized features
 
-**This system should be available** for any computer (Windows, Mac, Linux) with 
+**The aim is to provide a simple, searchable photo archive gallery system**. The photo
+  documentation should be essential, like also support for showing photos in prepared
+  albums as well as pictures selected for occasional purposes.
+
+**It should be available** for any computer (Windows, Mac, Linux) with 
   any modern web browser; from a server, a cloud, or locally, when required support 
-  software is available (including Nodejs, SQLite and some others). Its aim is to
-  serve as a searchable photo archive gallery where the documentation is essential, 
-  and also being a tool for preparing and showing photos in prepared albums as well as
-  pictures selected for occasional purposes.**\***
+  software is available (including Nodejs, SQLite and some others).**\***
 
 **The GUI is meant to be self-explaining** and intuitive, with an image
   'content menu'. The user is encouraged to observe 'tool tip' texts.

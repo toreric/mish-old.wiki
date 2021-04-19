@@ -55,8 +55,8 @@
 
 **\* There is a user login system** where the user's credentials tells what
   is allowed regarding permanent modifications of albums and pictures.
-  Anyone is logged in as user **guest** and must be qualified by the gallery
-  administrator to be allowed to log in otherwise, thus getting more permissions
-  than to just view pictures and reorder them (temporarily; click the category
+  Anyone is by default logged in as user **guest**; must be qualified by the gallery
+  administrator to be allowed to log in otherwise, in order to get more permissions
+  than just to view pictures and reorder them (temporarily; click the category
   label, e.g. `[guest]`, to get an overview).
 

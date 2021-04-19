@@ -20,7 +20,7 @@
   album) may be "dis-structured" without loss of information regarding
   any individual image, except their sequencing and hide status in the
   directory/album. The description texts may be immediately updated when
-  the pictures are viewed. Any image may be shown in several albums through
+  the pictures are viewed, and any image may be shown in several albums through
   links, managed by the user's GUI.**\***
 
 **Image albums**, directories distuingished by an empty indicator file named

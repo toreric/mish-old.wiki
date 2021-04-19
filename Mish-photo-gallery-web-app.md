@@ -7,10 +7,6 @@
   and also being a tool for preparing and showing photos in prepared albums as well as
   pictures selected for occasional purposes.**\***
 
-**Common image formats** should be accepted, TIFF included. Also GIF 
-  images can be shown using fake-named 'PNG GIFs' as thumbnail/slideshow 
-  images, though, of course, without any metadata.
-
 **Image descriptions** are contained in the metadata of the original image
   (exception: GIFs). All texts and file names will be freely searchable
   over albums. This means that any image collection (directory/folder/
@@ -25,7 +21,11 @@
   _They live in the same directory_ as their originals as (fake) PNG files
   prefixed with `_mini_` and  `_show_`, respectively. Actually, real PNGs may
   be rare, most are probably JPEGs. For example, a TIFF image has a JPEG
-  thumbnail appearing as fake PNG.
+  thumbnail appearing as fake PNG. Most common image formats are accepted.
+  Also GIF images can be shown as thumbnail/slideshow fake "PNG GIF"s;
+  in this case, however, without any metadata.
+
+
 
 **Image names** (file names without extensions) must be unique within an
   album, for example, `namex.png` and `namex.jpg` may not co-exist (NOTE:

@@ -56,5 +56,6 @@
 **\* There is a user login system** where the user's credentials tells what
   is allowed regarding permanent modifications of albums and pictures.
   Anyone is logged in as **guest** and must be qualified by the gallery administrator
-  to be allowed to do other than reorder pictures and view them (click on `[guest]` for overview).
+  to be allowed to do other than reorder pictures and view them
+  (click on the category label `[guest]` for an overview).
 

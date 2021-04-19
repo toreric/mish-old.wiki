@@ -12,7 +12,7 @@
   There is an image temporary-marking tool, and the thumbnails are
   draggable into desired order, which may be saved.**\***
   There are no manuals except ` ? ` buttons. The ESC key has generally
-  a 'close window/go back/leave' meaning
+  a "close window", "go back" or "leave" meaning.
 
 **Image descriptions** are contained in the metadata of the original image
   (exception: GIFs). All texts and file names will be freely searchable

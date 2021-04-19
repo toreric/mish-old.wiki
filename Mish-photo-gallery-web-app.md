@@ -5,7 +5,7 @@
   software is available (including Nodejs, SQLite and some others). Its aim is to
   serve as a searchable photo archive gallery where the documentation is essential, 
   and also being a tool for preparing and showing photos in prepared albums as well as
-  pictures selected for occasional purposes.*
+  pictures selected for occasional purposes.**\***
 
 **Common image formats** should be accepted, TIFF included. Also GIF 
   images can be shown using fake-named 'PNG GIFs' as thumbnail/slideshow 
@@ -17,7 +17,7 @@
   album) may be "dis-structured" without loss of information regarding
   any individual image, except their sequencing and hide status in the
   directory/album. The description texts may be immediately updated when
-  the pictures are viewed.*
+  the pictures are viewed.**\***
 
 **Thumbnail and slideshow images** are automatically regenerated
   when needed (example: when the original image is updated/edited; the
@@ -43,7 +43,7 @@
 **The GUI is meant to be self-explaining** and intuitive, with an image
   'content menu'. The user is encouraged to observe 'tool tip' texts.
   There is an image temporary-marking tool, and the thumbnails are
-  draggable into desired order, which may be saved.*
+  draggable into desired order, which may be saved.**\***
   There are no manuals except ` ? ` buttons. The ESC key has generally
   a 'close window/go back/leave' meaning
 

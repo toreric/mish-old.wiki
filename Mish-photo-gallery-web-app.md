@@ -5,7 +5,7 @@
   albums as well as pictures selected for occasional purposes.
   It should be available for any computer (Windows, Mac, Linux) with any modern
   web browser; from a server, a cloud, or locally, as soon as required support 
-  software is available (including Nodejs, SQLite and some others).
+  software could be made available (including Nodejs, SQLite and some others).
 
 **The GUI is meant to be self-explaining** and intuitive, with an image
   'content menu'. The user is encouraged to observe 'tool tip' texts.

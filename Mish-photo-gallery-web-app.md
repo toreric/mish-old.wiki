@@ -26,7 +26,7 @@
 **Image albums**, directories distuingished by an empty indicator file named
   `.imdb`, are leafs in directory trees with image files. Albums may be
   pre-populated or filled by image uploads, managed by the GUI.*
-  _Each image album_ contains its own auto-generated list of image names,
+  Each image album contains its own auto-generated list of image names,
   called `_imdb_order.txt`, with the desired image show order, and other
   'show-time properties', such as hide/show settings.
 

@@ -15,13 +15,13 @@
   a "close window", "go back", or "leave" meaning. Have a try (in Swedish) at [mish.hopto.org](https://mish.hopto.org/)!
 
 **Image descriptions** are contained in the metadata of the original image
-  (exception: GIFs). All texts and file names will be freely searchable
-  over albums. This means that any image collection (directory/folder/
+  (exception: GIFs). This means that any image collection (directory/folder/
   album) may be "dis-structured" without loss of information regarding
   any individual image, except their sequencing and hide status in the
   directory/album. The description texts may be immediately updated when
   the pictures are viewed, and any image may be shown in several albums through
-  links, managed by the user's GUI.**\***
+  links, managed by the user's GUI.**\*** All texts and file names will be freely
+  searchable over albums.
 
 **Image albums**, directories distuingished by an empty indicator file named
   `.imdb`, are leafs in directory trees with image files. Albums may be

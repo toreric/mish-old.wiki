@@ -7,9 +7,9 @@
   web browser; from a server, a cloud, or locally, as soon as required support 
   software could be made available (including Nodejs, SQLite and some others).
 
-**The GUI is meant to be self-explaining** and intuitive, with an image
-  'content menu'. The user is encouraged to observe 'tool tip' texts.
-  There is an image temporary-marking tool, and the thumbnails are
+**The GUI is meant to be self-explaining** and intuitive, with each gallery image
+  having a 'content menu'. The user is encouraged to observe 'tool tip' texts.
+  There is a tool for temporary marking images, and the thumbnails are
   draggable into desired order, which may be saved.**\***
   There are no manuals except ` ? ` buttons and tooltips. The ESC key has generally
   a "close window", "go back", or "leave" meaning. Have a try at
